@@ -18,10 +18,11 @@ java nio由以下几个核心部分组成：
 
 channel和buffer:
   channel和buffer有好几种类型，下面是java nio中的一些主要channel的实现：
-      FileChannel
-      DatagramChannel
-      SocketChannel
-      ServerSocketChannel
+
+      FileChannel  从文件中读写数据
+      DatagramChannel 能通过UDP读写网络中的数据
+      SocketChannel   能通过TCP读写网络中的数据
+      ServerSocketChannel 可以监听新进来的TCP链接
             基本上，所有的IO在NIO中都从一个channel开始，channel有点像流。
             channel--------------------->buffer      数据可以从channel读到buffer
             channel<---------------------buffer      数据也可以从buffer写到channel
