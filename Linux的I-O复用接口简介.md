@@ -18,4 +18,4 @@ Java  Epoll isAvailable:  (jdk一般只支持linux平台，而不支持windows�
   使用mmap加速内核与用户空间的消息传递
   内核微调
 
-
+http://www.88cto.com/996655/article/details/31385.html
