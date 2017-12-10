@@ -17,10 +17,10 @@ kern.memorystatus_purge_on_critical: 8
 ### 2.查询某一内核参数值
 ```java
 sysctl -a | grep net.ipv4.ip_forward
-java
+```
 
 ### 3.从配置文件"/ect/sysctl.conf"加载内核参数设置
-```
+```java
 sysctl -p
 ```
 ### 4.动态修改内核参数值(重启后恢复默认值，不具备永久性)
